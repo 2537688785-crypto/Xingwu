@@ -10,7 +10,6 @@ Windows 11 桌面工具箱：状态胶囊 · 音乐控制 · 文件中转 · 随
 [![Windows build](https://github.com/2537688785-crypto/Xingwu/actions/workflows/windows.yml/badge.svg?branch=main)](https://github.com/2537688785-crypto/Xingwu/actions/workflows/windows.yml)
 [![版本：7.4.0-preview.1](https://img.shields.io/badge/version-7.4.0--preview.1-7c6cff?style=flat-square)](CHANGELOG.md)
 [![平台：Windows 11 x64](https://img.shields.io/badge/platform-Windows%2011%20x64-0078D4?style=flat-square)](#兼容性与已知限制)
-[![C# / WinForms](https://img.shields.io/badge/stack-C%23%20%2F%20WinForms-512BD4?style=flat-square)](#快速开始)
 [![许可证：MIT](https://img.shields.io/badge/license-MIT-3fb950?style=flat-square)](LICENSE)
 
 [简体中文](README.md) · [English](README.en.md) · [使用说明](docs/USAGE.md) · [隐私说明](PRIVACY.md) · [更新记录](CHANGELOG.md) · [参与贡献](CONTRIBUTING.md)
@@ -60,6 +59,8 @@ Windows 11 桌面工具箱：状态胶囊 · 音乐控制 · 文件中转 · 随
 启动后，点击屏幕顶部的状态胶囊即可打开主面板；右键胶囊可打开耳机检查与本地 LRC 歌词菜单。
 
 ### 从源码运行
+
+星坞使用 C#、WinForms 和 Windows 系统接口编写。
 
 **环境要求**：64 位 Windows 11；使用系统自带的 .NET Framework 4.x 编译器和 Windows Runtime 组件，无需下载第三方依赖。
 
