@@ -6,6 +6,7 @@
 
 Windows 11 桌面工具箱：状态胶囊 · 音乐控制 · 文件中转 · 随手记 · 剪贴板历史 · 截图贴图
 
+[![下载：Windows x64 压缩包](https://img.shields.io/badge/download-Windows%20x64%20ZIP-2ea44f?style=flat-square)](https://github.com/2537688785-crypto/Xingwu/releases/download/v7.4.0-preview.1/Xingwu-7.4.0-preview.1-win-x64.zip)
 [![Windows build](https://github.com/2537688785-crypto/Xingwu/actions/workflows/windows.yml/badge.svg?branch=main)](https://github.com/2537688785-crypto/Xingwu/actions/workflows/windows.yml)
 [![版本：7.4.0-preview.1](https://img.shields.io/badge/version-7.4.0--preview.1-7c6cff?style=flat-square)](CHANGELOG.md)
 [![平台：Windows 11 x64](https://img.shields.io/badge/platform-Windows%2011%20x64-0078D4?style=flat-square)](#兼容性与已知限制)
@@ -21,7 +22,7 @@ Windows 11 桌面工具箱：状态胶囊 · 音乐控制 · 文件中转 · 随
 </div>
 
 > [!NOTE]
-> **7.4.0-preview.1 是预发布版**，目前仅提供源码，尚未发布安装包。界面仅支持简体中文，预发布版不检查更新。
+> **7.4.0-preview.1 是预发布版。** 可前往 [Releases](https://github.com/2537688785-crypto/Xingwu/releases/tag/v7.4.0-preview.1) 下载 Windows x64 压缩包，解压后即可运行。界面仅支持简体中文，预发布版不检查更新。
 
 ## 功能一览
 
@@ -46,6 +47,16 @@ Windows 11 桌面工具箱：状态胶囊 · 音乐控制 · 文件中转 · 随
 
 ## 快速开始
 
+### 下载运行
+
+前往 [Releases 页面](https://github.com/2537688785-crypto/Xingwu/releases/tag/v7.4.0-preview.1) 下载 **Xingwu-7.4.0-preview.1-win-x64.zip**，解压后双击 **星坞.exe**，无需安装或自行编译。
+
+这个预览版尚未进行代码签名；可用 [SHA256SUMS.txt](https://github.com/2537688785-crypto/Xingwu/releases/download/v7.4.0-preview.1/SHA256SUMS.txt) 核对压缩包的 SHA-256 值。启动前请退出正在运行的旧版；若旧版启用过登录启动，建议先在旧版中关闭，待新版启动后再启用。
+
+启动后，点击屏幕顶部的状态胶囊即可打开主面板；右键胶囊可打开耳机检查与本地 LRC 歌词菜单。
+
+### 从源码运行
+
 **环境要求**：64 位 Windows 11；使用系统自带的 .NET Framework 4.x 编译器和 Windows Runtime 组件，无需下载第三方依赖。
 
 在 PowerShell 中执行：
@@ -57,9 +68,7 @@ cd Xingwu
 .\build\星坞.exe
 ```
 
-也可以下载源码压缩包解压，在仓库根目录运行后两行命令。启动前请退出正在运行的旧版；若旧版启用过登录启动，建议先在旧版中关闭，待新版启动后再启用。
-
-启动后，点击屏幕顶部的状态胶囊即可打开主面板；右键胶囊可打开耳机检查与本地 LRC 歌词菜单。
+也可以下载源码压缩包解压，在仓库根目录运行后两行命令。
 
 ### 默认快捷键
 
