@@ -6,6 +6,7 @@
 
 Windows 11 桌面工具箱：状态胶囊 · 音乐控制 · 文件中转 · 随手记 · 剪贴板历史 · 截图贴图
 
+[![Windows build](https://github.com/2537688785-crypto/Xingwu/actions/workflows/windows.yml/badge.svg?branch=main)](https://github.com/2537688785-crypto/Xingwu/actions/workflows/windows.yml)
 [![版本：7.4.0-preview.1](https://img.shields.io/badge/version-7.4.0--preview.1-7c6cff?style=flat-square)](CHANGELOG.md)
 [![平台：Windows 11 x64](https://img.shields.io/badge/platform-Windows%2011%20x64-0078D4?style=flat-square)](#兼容性与已知限制)
 [![C# / WinForms](https://img.shields.io/badge/stack-C%23%20%2F%20WinForms-512BD4?style=flat-square)](#快速开始)
