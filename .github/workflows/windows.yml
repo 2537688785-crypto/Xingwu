@@ -13,7 +13,10 @@ jobs:
         with:
           persist-credentials: false
       - name: Compile Xingwu
-        shell: powershell
+        # GitHub writes inline scripts as UTF-8 without a BOM.
+        # Windows PowerShell 5.1 misreads the Chinese executable name there,
+        # so run the step in PowerShell 7 instead.
+        shell: pwsh
         run: |
           .\build.ps1
           if (!(Test-Path -LiteralPath '.\build\星坞.exe')) { throw 'Missing executable' }
