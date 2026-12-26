@@ -6,6 +6,7 @@
 
 Status capsule · Music controls · File drop zone · Quick notes · Clipboard history · Screenshot pinning
 
+[![Windows build](https://github.com/2537688785-crypto/Xingwu/actions/workflows/windows.yml/badge.svg?branch=main)](https://github.com/2537688785-crypto/Xingwu/actions/workflows/windows.yml)
 [![Version: 7.4.0-preview.1](https://img.shields.io/badge/version-7.4.0--preview.1-7c6cff?style=flat-square)](CHANGELOG.md)
 [![Platform: Windows 11 x64](https://img.shields.io/badge/platform-Windows%2011%20x64-0078D4?style=flat-square)](#compatibility-and-known-limitations)
 [![C# / WinForms](https://img.shields.io/badge/stack-C%23%20%2F%20WinForms-512BD4?style=flat-square)](#get-started)
