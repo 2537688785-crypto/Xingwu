@@ -15,7 +15,7 @@ Status capsule · Music controls · File drop zone · Quick notes · Clipboard h
 
 [简体中文](README.md) · English · [Usage guide (Chinese)](docs/USAGE.md) · [Privacy (Chinese)](PRIVACY.md) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md)
 
-<img src="docs/Flow.gif" width="720" alt="Flowing gradient text on the Xingwu status capsule; network and CPU readings are sample data">
+![Flowing gradient text on the Xingwu status capsule; network and CPU readings are sample data](docs/Flow.gif)
 
 <sub>Status capsule · flowing gradient effect (network and CPU readings are sample data)</sub>
 
@@ -33,17 +33,21 @@ Status capsule · Music controls · File drop zone · Quick notes · Clipboard h
 - **Screenshot pinning** — Press `Ctrl + Alt + S`, select part of the screen and pin it to the desktop. Drag it around, copy or save it, or double-click to close it.
 - **Quick launchers** — Open Desktop, Documents, Calculator, Notepad, Paint and Task Manager from the main window.
 
-<p align="center">
-  <img src="docs/Dark.png" width="820" alt="Xingwu main window in dark theme: Status capsule, Clipboard and Pin screenshot shortcuts at the top, with File drop zone and Quick notes below">
-  <br>
-  <sub>Xingwu main window · dark theme</sub>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="docs/Blue62.png" width="420" alt="Expanded status capsule with music controls; track title is sample data">
-  <br>
-  <sub>Expanded status capsule · music controls (sample track)</sub>
-</p>
+![Xingwu main window in dark theme: Status capsule, Clipboard and Pin screenshot shortcuts at the top, with File drop zone and Quick notes below](docs/Dark.png)
+
+<sub>Xingwu main window · dark theme</sub>
+
+</div>
+
+<div align="center">
+
+![Expanded status capsule with music controls; track title is sample data](docs/Blue62.png)
+
+<sub>Expanded status capsule · music controls (sample track)</sub>
+
+</div>
 
 ## Get started
 
