@@ -10,7 +10,6 @@ Status capsule · Music controls · File drop zone · Quick notes · Clipboard h
 [![Windows build](https://github.com/2537688785-crypto/Xingwu/actions/workflows/windows.yml/badge.svg?branch=main)](https://github.com/2537688785-crypto/Xingwu/actions/workflows/windows.yml)
 [![Version: 7.4.0-preview.1](https://img.shields.io/badge/version-7.4.0--preview.1-7c6cff?style=flat-square)](CHANGELOG.md)
 [![Platform: Windows 11 x64](https://img.shields.io/badge/platform-Windows%2011%20x64-0078D4?style=flat-square)](#compatibility-and-known-limitations)
-[![C# / WinForms](https://img.shields.io/badge/stack-C%23%20%2F%20WinForms-512BD4?style=flat-square)](#get-started)
 [![License: MIT](https://img.shields.io/badge/license-MIT-3fb950?style=flat-square)](LICENSE)
 
 [简体中文](README.md) · English · [Usage guide (Chinese)](docs/USAGE.md) · [Privacy (Chinese)](PRIVACY.md) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md)
@@ -60,6 +59,8 @@ This preview is unsigned; verify the ZIP's SHA-256 against [SHA256SUMS.txt](http
 After launch, click the capsule at the top of the screen to open the main window. Right-click the capsule for the headphone check and local LRC lyrics menu.
 
 ### Run from source
+
+Xingwu is written in C# with WinForms and Windows system APIs.
 
 **Requirements**: 64-bit Windows 11 with the built-in .NET Framework 4.x compiler and Windows Runtime components. No third-party packages are required.
 
