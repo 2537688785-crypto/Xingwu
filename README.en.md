@@ -6,6 +6,7 @@
 
 Status capsule · Music controls · File drop zone · Quick notes · Clipboard history · Screenshot pinning
 
+[![Download: Windows x64 ZIP](https://img.shields.io/badge/download-Windows%20x64%20ZIP-2ea44f?style=flat-square)](https://github.com/2537688785-crypto/Xingwu/releases/download/v7.4.0-preview.1/Xingwu-7.4.0-preview.1-win-x64.zip)
 [![Windows build](https://github.com/2537688785-crypto/Xingwu/actions/workflows/windows.yml/badge.svg?branch=main)](https://github.com/2537688785-crypto/Xingwu/actions/workflows/windows.yml)
 [![Version: 7.4.0-preview.1](https://img.shields.io/badge/version-7.4.0--preview.1-7c6cff?style=flat-square)](CHANGELOG.md)
 [![Platform: Windows 11 x64](https://img.shields.io/badge/platform-Windows%2011%20x64-0078D4?style=flat-square)](#compatibility-and-known-limitations)
@@ -21,7 +22,7 @@ Status capsule · Music controls · File drop zone · Quick notes · Clipboard h
 </div>
 
 > [!NOTE]
-> **7.4.0-preview.1 is a pre-release.** Only the source code is available; there is no installer yet. The interface is Simplified Chinese only, and pre-release builds do not check for updates.
+> **7.4.0-preview.1 is a pre-release.** Download the Windows x64 ZIP from [Releases](https://github.com/2537688785-crypto/Xingwu/releases/tag/v7.4.0-preview.1) and run it after extracting — no build needed. The interface is Simplified Chinese only, and pre-release builds do not check for updates.
 
 ## Features
 
@@ -46,6 +47,16 @@ Status capsule · Music controls · File drop zone · Quick notes · Clipboard h
 
 ## Get started
 
+### Download and run
+
+Get **Xingwu-7.4.0-preview.1-win-x64.zip** from the [Releases page](https://github.com/2537688785-crypto/Xingwu/releases/tag/v7.4.0-preview.1), extract it, and double-click **星坞.exe**. No installer or build is required.
+
+This preview is unsigned; verify the ZIP's SHA-256 against [SHA256SUMS.txt](https://github.com/2537688785-crypto/Xingwu/releases/download/v7.4.0-preview.1/SHA256SUMS.txt). Close any older running copy before launching. If the older copy enabled launch at login, turn it off there first and re-enable it after the new version starts.
+
+After launch, click the capsule at the top of the screen to open the main window. Right-click the capsule for the headphone check and local LRC lyrics menu.
+
+### Run from source
+
 **Requirements**: 64-bit Windows 11 with the built-in .NET Framework 4.x compiler and Windows Runtime components. No third-party packages are required.
 
 Run the following in PowerShell:
@@ -57,9 +68,7 @@ cd Xingwu
 .\build\星坞.exe
 ```
 
-Alternatively, download and extract the source archive and run the last two commands from the repository root. Close any older running copy before launching. If the older copy enabled launch at login, turn it off there first and re-enable it after the new version starts.
-
-After launch, click the capsule at the top of the screen to open the main window. Right-click the capsule for the headphone check and local LRC lyrics menu.
+Alternatively, download and extract the source archive and run the last two commands from the repository root.
 
 ### Default shortcuts
 
