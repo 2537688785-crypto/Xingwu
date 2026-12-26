@@ -15,7 +15,7 @@ Windows 11 桌面工具箱：状态胶囊 · 音乐控制 · 文件中转 · 随
 
 [简体中文](README.md) · [English](README.en.md) · [使用说明](docs/USAGE.md) · [隐私说明](PRIVACY.md) · [更新记录](CHANGELOG.md) · [参与贡献](CONTRIBUTING.md)
 
-<img src="docs/Flow.gif" width="720" alt="星坞状态胶囊的渐变流光效果，网速与 CPU 为模拟数据">
+![星坞状态胶囊的渐变流光效果，网速与 CPU 为模拟数据](docs/Flow.gif)
 
 <sub>状态胶囊 · 渐变流光效果（网速与 CPU 为演示数据）</sub>
 
@@ -33,17 +33,21 @@ Windows 11 桌面工具箱：状态胶囊 · 音乐控制 · 文件中转 · 随
 - **截图贴图**：按 `Ctrl + Alt + S` 框选屏幕区域，把参考截图钉在桌面上。可拖动、复制或保存，双击即可关闭。
 - **常用入口**：在主窗口一键打开桌面、我的文档、计算器、记事本、画图和任务管理器。
 
-<p align="center">
-  <img src="docs/Dark.png" width="820" alt="星坞主窗口（深色主题）：顶部是状态胶囊、剪贴板、截图贴图入口，下方是文件中转和随手记">
-  <br>
-  <sub>星坞主窗口 · 深色主题</sub>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="docs/Blue62.png" width="420" alt="展开后的状态胶囊音乐控制栏，曲目为演示数据">
-  <br>
-  <sub>展开状态胶囊 · 音乐控制栏（曲目为演示数据）</sub>
-</p>
+![星坞主窗口（深色主题）：顶部是状态胶囊、剪贴板、截图贴图入口，下方是文件中转和随手记](docs/Dark.png)
+
+<sub>星坞主窗口 · 深色主题</sub>
+
+</div>
+
+<div align="center">
+
+![展开后的状态胶囊音乐控制栏，曲目为演示数据](docs/Blue62.png)
+
+<sub>展开状态胶囊 · 音乐控制栏（曲目为演示数据）</sub>
+
+</div>
 
 ## 快速开始
 
